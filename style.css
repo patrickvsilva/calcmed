@@ -95,6 +95,8 @@ main {
   gap: 12px;
 }
 
+.grid-2 > * { min-width: 0; }
+
 @media (min-width: 540px) {
   .grid-2 { grid-template-columns: 1fr 1fr; gap: 16px; }
 }
@@ -124,7 +126,13 @@ select {
   transition: border-color .2s, box-shadow .2s;
 }
 
-input[type="date"] { color-scheme: light; }
+input[type="date"] {
+  color-scheme: light;
+  max-width: 100%;
+  min-width: 0;
+}
+
+#due-date { width: min(100%, 11.5rem); }
 
 input:focus, select:focus {
   border-color: var(--accent);
