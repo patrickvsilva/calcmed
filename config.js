@@ -1,5 +1,5 @@
 /**
- * CalcuMed – Configuração do Plano de Saúde Familiar
+ * CalcMed – Configuração do Plano de Saúde Familiar
  * ─────────────────────────────────────────────────
  * Edite este arquivo para definir os dados iniciais da calculadora.
  * Não é necessário mexer no index.html.
